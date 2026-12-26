@@ -18,7 +18,7 @@ Every other tracker goes through the **Other** option in `/setup-matt-pocock-ski
 
 ## In this fork
 
-This fork adds one more template, Follyops (`issue-tracker-follyops.md`). It is a stub that sends a session to a guide shipped with Follyops, so it hard-codes no CLI shape beyond that one command.
+This fork adds one more template, Follyops (`issue-tracker-follyops.md`). It is a stub that sends a session to a guide shipped with Follyops, so the CLI shape it hard-codes stays small: the template holds one command, and setup adds `follyops init`, one query and the `workflows` setting.
 
 ## Prior requests
 

@@ -45,9 +45,9 @@ The tracker options:
 | **Follyops** | the project's Follyops store | the `follyops` CLI, 0.4.0 or later |
 | **Other** | wherever you say | one paragraph from you describing the workflow |
 
-All but the last ship as templates in the skill and work out of the box. Local markdown is a full option, not a fallback. The skill supports a solo project with no remote. One caveat: don't use local markdown if you use GitHub. They are alternatives, so pick one.
+The first three ship as templates in the skill and work out of the box. Local markdown is a full option, not a fallback. The skill supports a solo project with no remote. One caveat: don't use local markdown if you use GitHub. They are alternatives, so pick one.
 
-The Follyops template is a stub. It tells each session to run `follyops guide issue-tracker` before it touches the tracker, and the page that prints comes from the installed release. The commands never go stale in your repo. The guide prints only where `follyops.json` lists the workflow folder `casey`, so setup checks that it prints, and offers to add the folder if it doesn't.
+Follyops ships as a template too, but a stub. It tells each [session](https://www.aihero.dev/ai-coding-dictionary/session) to run `follyops guide issue-tracker` before it touches the tracker, and the page that prints comes from the installed release. The commands never go stale in your repo.
 
 "Other" is a full option too. It is how Jira, Linear, Azure DevOps and Beads all work. You describe the workflow, the skill records your prose in `docs/agents/issue-tracker.md`, and the downstream skills follow the prose. Users have already built this: a Jira-over-[MCP](https://www.aihero.dev/ai-coding-dictionary/mcp) variant, a Gitea CLI shaped like `gh`, a hand-built local dashboard.
 
