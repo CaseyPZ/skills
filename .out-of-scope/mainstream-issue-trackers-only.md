@@ -16,6 +16,10 @@ Popularity doesn't change this. Jira is widely used and has an official CLI (`ac
 
 Every other tracker goes through the **Other** option in `/setup-matt-pocock-skills`: you describe your workflow in a paragraph and the skill records it as prose in `docs/agents/issue-tracker.md`. That file is yours. If you've refined a Jira or Linear workflow that works, keep it in your own repo or publish it, and point the setup at it.
 
+## In this fork
+
+This fork adds one more template, Follyops (`issue-tracker-follyops.md`). It is a stub that sends a session to a guide shipped with Follyops, so the CLI shape it hard-codes stays small: the template holds one command, and setup adds `follyops init`, one query and the `workflows` setting.
+
 ## Prior requests
 
 - #99: "Add dex as an issue tracker backend" (dex was ~3 months old and ~300 stars at the time of the request)
